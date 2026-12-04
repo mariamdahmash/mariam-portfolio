@@ -155,7 +155,7 @@ export const projects: Project[] = [
       'Free and premium plans with real trip booking',
     ],
     stack: ['React', 'Node.js', 'MongoDB', 'Socket.IO', 'Tailwind CSS'],
-    image: '/shots/kemet.png',
+    image: '/shots/kemet.jpg',
     links: [
       { label: 'Live demo', href: 'https://drive.google.com/file/d/1RWef2dN3FRcr__9obSP2kQ1LpjCGKe7K/view?usp=sharing', kind: 'live' },
       { label: 'Code', href: 'https://github.com/shahdyasser126/Kemet-Gate', kind: 'code' },
