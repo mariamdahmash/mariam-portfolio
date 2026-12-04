@@ -1,4 +1,4 @@
-import { ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { profile } from '../data'
 import Reveal from './Reveal'
 
@@ -24,6 +24,9 @@ export default function Contact() {
               <a className="btn" href={profile.cv} download>
                 <Download size={16} /> Download CV
               </a>
+              <a className="btn" href={profile.whatsapp} target="_blank" rel="noreferrer">
+                <MessageCircle size={16} /> WhatsApp
+              </a>
               <a className="btn" href={profile.github} target="_blank" rel="noreferrer">
                 <Github size={16} /> GitHub
               </a>
@@ -37,6 +40,9 @@ export default function Contact() {
               </a>
               <a href={`tel:${profile.phoneHref}`}>
                 <Phone size={14} /> {profile.phone}
+              </a>
+              <a href={profile.whatsapp} target="_blank" rel="noreferrer">
+                <MessageCircle size={14} /> WhatsApp
               </a>
               <span>
                 <MapPin size={14} /> {profile.location}

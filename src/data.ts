@@ -15,6 +15,7 @@ export const profile = {
   github: 'https://github.com/mariamdahmash',
   linkedin: 'https://www.linkedin.com/in/mariamkhaled-fullstack',
   cv: '/Mariam-Khaled-CV.pdf',
+  whatsapp: 'https://wa.me/201017624675',
   tagline:
     'I design and build full-stack web products end to end — from database models and APIs to the interface people actually use.',
   summary:
@@ -155,7 +156,10 @@ export const projects: Project[] = [
     ],
     stack: ['React', 'Node.js', 'MongoDB', 'Socket.IO', 'Tailwind CSS'],
     image: '/shots/kemet.png',
-    links: [{ label: 'Code', href: 'https://github.com/shahdyasser126/Kemet-Gate', kind: 'code' }],
+    links: [
+      { label: 'Live demo', href: 'https://drive.google.com/file/d/1RWef2dN3FRcr__9obSP2kQ1LpjCGKe7K/view?usp=sharing', kind: 'live' },
+      { label: 'Code', href: 'https://github.com/shahdyasser126/Kemet-Gate', kind: 'code' },
+    ],
     accent: '#f59e0b',
   },
   {
